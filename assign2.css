@@ -1,0 +1,244 @@
+section{
+    /* background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrj0RJQfccor8BozsUipejnSSLT7EbGNE6Z3S7ir7JaMuVnIBr"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div2{
+    margin-left: 300px;
+    margin-right: 300px;
+
+}
+.div2>h3,p{
+    text-align: center;
+}
+aside{
+    margin-left: 450px;
+    margin-top: -200px;
+}
+.main{
+    color: #777;
+    font-size: 17px;
+    font-family: "Lato", sans-serif;
+}
+.sec1{
+    background-image: url("https://th.bing.com/th/id/OIP.T25VGR8E7sNbSjwFt4h2iQHaE8?w=208&h=139&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* padding-top: -50px; */
+    height: 300px;
+}
+.pi5{
+   text-align: center;
+    letter-spacing: 20px;
+    color: black;
+    font-size: 50px;
+    padding-top: 80px;
+    line-height: 250px; 
+}
+.sec2>img{
+    width: 300px;
+    height: 200px;
+    margin-left: 100px;  
+}
+.sec2>h5{
+    margin-left: -400px;
+}
+.pc1,.pc2,.pc3{
+    letter-spacing: 20px;
+}
+.sec2>h5{
+    text-align: center;
+    filter: grayscale(100%) brightness(0%);
+}
+nav{
+    background-color: white;
+    color: black;
+    padding-top: 50px;
+}
+nav>a{
+    text-decoration: none;
+    color: black;
+}
+.a1{
+    margin-left: 50px;
+}
+.a2{
+    margin-left: 40px;
+}
+.a3{
+    margin-left: 30px;
+}
+.a4{
+    margin-left: 40px;
+}
+.ar>img{
+    height: 200px;
+    width: 1500px;
+}
+.img2{
+    height: 300px;
+    width: 1500px;
+}
+.pg1 {
+  letter-spacing: 10px;
+  color: #555;
+  margin: 0px 0 0px;
+  padding-left: 10%;
+  text-align: left;
+}
+.progress {
+  width: 80%;
+  height: 35px;
+  background-color: #f1f1f1;
+  margin: 0 auto 30px;
+}
+.bar {
+  height: 100%;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  line-height: 35px;
+  font-size: 14px;
+}
+.div3{
+    margin-left: 280px;
+    margin-right: 280px;
+    text-align: center;
+}
+.d3as1{
+    margin-left: 200px;
+}
+.btn1{
+    background-color: #eeecec;
+    height: 50px;
+    width: 120px;
+    color: black;
+    border: white;
+}
+.btn1:hover{
+    background-color: #a09d9d;
+    color: black;
+}
+.sec3>img{
+    height: 200px;
+    width: 250px;
+    margin-left: 300px;
+}
+#aside3{
+    margin-left: 600px;
+}
+#aside3>p{
+    margin-left: -600px;
+}
+#aside3>input{
+    width: 300px;
+    height: 40px;
+}
+.btn2{
+    background-color: black;
+    color: white;
+    height: 50px;
+    width: 150px;
+    font-size: 15px;
+    margin-left: 1000px;
+}
+.btn2:hover{
+    background-color: #e0dfdf;
+    color: black;
+}
+.ip3{
+    width: 1000px;
+}
+footer{
+    background-color: #9a9595;
+    height: 200px;
+    width: 1500px;
+    align-items: center;
+    padding: 50px;
+}
+footer:hover{
+    background-color: black;
+}
+.pl{ 
+    text-align: center;
+    color: white;
+    background-color: rgb(253, 244, 244);
+    color: black;
+    width: 120px;
+    height: 35px;
+    margin-left: 700px;
+}
+.pl:hover{
+    background-color: #e0dfdf;
+}
+.hl{
+    text-align: center;
+    background-color: #9a9595;
+    height: 150px;
+    padding-top: 80px;
+}
+.h2{
+    background-image: url("https://th.bing.com/th/id/OIP.kFafs1BKUcGV6YuliU_vGQHaEJ?w=322&h=181&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.pl2{
+    text-align: center;
+    letter-spacing: 20px;
+    color: white;
+    font-size: 50px;
+    padding-top: 80px;
+    line-height: 250px;
+}
+.div21{
+    background-image: url("https://th.bing.com/th/id/OIP.ru0gJ2-BGtgM5REs3GAuiwHaE8?w=271&h=182&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 350px;
+}
+.Ph4{
+    /* display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate; */
+    text-align: center;
+    letter-spacing: 40px;
+    color: #ffffff;
+    font-size: 50px;
+    padding-top: 120px;
+}
+.diol{
+    height: 200px;
+    width: 1500px;
+    background-color: #666464;
+    margin-left: -300px;
+    color: white;
+}
+.ol1{
+    /* margin-left: 0px; */
+    padding-top: 90px;
+    font-size: 25px;
+    margin-right: 1150px;
+}
+.ol2{
+    /* margin-left: 100px; */
+    margin-top: -90px;
+    font-size: 25px;
+    margin-right: 400px;
+}
+.ol3{
+    margin-left: 450px;
+    margin-top: -70px;
+    font-size: 25px;
+    margin-right: 50px;
+}
+.ol4{
+    margin-left: 1200px;
+    margin-top: -90px;
+    font-size: 25px;
+    margin-right: 200px;
+}
+
